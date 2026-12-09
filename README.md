@@ -10,4 +10,4 @@
 
 **Process and documentaion
 - UX testing: Feedback from users and peers - see: UXtestingdoc.pdf
-- Iteration history - see: iterationprocessportfolio.pdf
+- Iteration history - see: iteration-process-slides.pdf
