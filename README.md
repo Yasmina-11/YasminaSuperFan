@@ -9,5 +9,5 @@
 - Designed and refined through an iterative development process.
 
 **Process and documentaion
-- UX testing: Feedback from users and peers - see: UX testing doc
-- Iteration history - see: iteration process portfolio
+- UX testing: Feedback from users and peers - see: UXtestingdoc.pdf
+- Iteration history - see: iterationprocessportfolio.pdf
