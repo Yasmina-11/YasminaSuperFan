@@ -1,0 +1,169 @@
+/* the 100vh and 100vw set the size of the body to fill the viewport (screen) */
+body {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  margin: 0;
+  overflow-x: hidden;
+  overflow-y: hidden;
+  background-color: #d2890a;
+}
+
+/* build your layout */
+.characterscontainer,
+.resetcontainer {
+  height: 100%;
+  width: 100%;
+  visibility: hidden;
+}
+.characters {
+  height: calc(100% / 3);
+  width: 100%;
+  position: relative;
+  border-bottom: 3px solid rgba(255, 213, 0, 0.918);
+  box-sizing: border-box;
+}
+.topborder {
+  border-top: 3px solid rgba(255, 213, 0, 0.918);
+}
+.charactername {
+  right: 5%;
+  left: auto;
+  transform: none;
+  width: auto;
+  font-size: 25px;
+  color: #f2ede5;
+  text-align: right;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+p {
+  position: absolute;
+  top: 5%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 90%;
+  margin: 0;
+  font-size: 35px;
+  font-weight: bold;
+  text-align: center;
+  color: #ffffff;
+  text-shadow: 0 0 5px #ffffff, 0 0 12px #ffffff, 0 0 20px #ffffff;
+  z-index: 100;
+}
+
+/* this will make ALL <img> elements at most 100% of their PARENT! */
+img {
+  max-height: 95%;
+  max-width: 95%;
+}
+
+.clickable3,
+.clickable4 {
+  cursor: pointer;
+  transition: transform 0.25s ease, filter 0.25s ease;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.pulse {
+  animation: pulse 2s infinite;
+}
+
+.hidename {
+  display: none;
+}
+
+/* this class goes on the PARENT div of the image */
+.center-content {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+.center-bottom {
+  justify-content: center;
+  align-items: flex-end;
+  display: flex;
+}
+
+.modal-hamilton-intro {
+  height: 100%;
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 99;
+  background-image: url("images/HAM_Background.jpg"); /* The image used */
+  background-position: center; /* Center the image */
+  background-repeat: no-repeat; /* Do not repeat the image */
+  background-size: cover; /* Resize the background image to cover the entire container */
+}
+
+/* colors to see divs */
+.green {
+  background-color: #85e21f;
+}
+.gold {
+  background-color: #d3a047;
+}
+.purple2 {
+  background-color: #48254b;
+}
+.gold2 {
+  background-color: #d8a65b;
+}
+.rose {
+  background-color: #915f6d;
+}
+
+@media only screen and (max-width: 600px) {
+  body {
+    height: 100vh;
+    width: 100vw;
+    display: block;
+    margin: 0;
+    overflow-y: visible;
+  }
+}
+
+/* NEON GLOW EFFECT */
+/* Hover effect */
+
+.clickable3,
+.clickable4 {
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* HOVER EFFECT */
+.clickable3:hover,
+.clickable4:hover {
+  transform: scale(1.03) translateY(-3px);
+}
+
+.clickable3:hover {
+  filter: drop-shadow(0 0 5px #f5c542) drop-shadow(0 0 10px #f5c542)
+    drop-shadow(0 0 20px #f5c542);
+}
+
+.clickable4:hover {
+  filter: drop-shadow(0 0 5px #ffffff) drop-shadow(0 0 10px #ffffff)
+    drop-shadow(0 0 20px #ffffff);
+}
+
+/* CLICK EFFECT */
+.clickable3:active,
+.clickable4:active {
+  transform: scale(0.9) translateY(0);
+}
