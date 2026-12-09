@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="preload" as="image" href="images/modalhamiltonintro.jpg" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Hamilton The Musical Experience</title>
+    <link rel="shortcut icon" type="image/png"
+    href="images/hamiltonSmallicon.png"
+  </head>
+  <body>
+    <!-- MODAL BODY (pop up at the start) -->
+    <div class="modal-hamilton-intro center-content" id="modalHamilton">
+      <img
+        src="images/modalclick.png"
+        class="clickable4 pulse"
+        onclick="closeModalHamilton()"
+        alt=""
+      />
+    </div>
+
+    <div class="characterscontainer yellow" id="leftbox2">
+      <div class="characters rose center-bottom topborder">
+        <p id="angelicatext" class="hidename charactername">
+          Angelica Schuyler
+        </p>
+        <img
+          src="images/AngelicaS.png"
+          class="clickable3"
+          id="angelica"
+          onclick="angelicaActions()"
+        />
+      </div>
+
+      <div class="characters gold2 center-bottom">
+        <p id="elizatext" class="hidename charactername">Eliza Schuyler</p>
+        <img
+          src="images/ElizaS.png"
+          class="clickable4"
+          id="eliza"
+          onclick="elizaActions()"
+        />
+      </div>
+
+      <div class="characters purple2 center-bottom">
+        <p id="philliptext" class="hidename charactername">Phillip Hamilton</p>
+        <img
+          src="images/philip.png"
+          class="clickable3"
+          id="phillip"
+          onclick="phillipActions()"
+        />
+      </div>
+    </div>
+
+    <div class="resetcontainer green" id="rightbox2">
+      <div class="characters rose center-bottom topborder">
+        <p id="hamiltontext" class="hidename charactername">Hamilton</p>
+        <img
+          src="images/Hamilton2.png"
+          class="clickable3"
+          id="hamilton"
+          onclick="hamiltonActions()"
+        />
+      </div>
+
+      <div class="characters gold2 center-content">
+        <img
+          src="images/modalclick.png"
+          class="clickable4"
+          onclick="resetEverything()"
+        />
+      </div>
+
+      <div class="characters purple2 center-bottom">
+        <p id="mulligantext" class="hidename charactername">
+          Hercules Mulligan
+        </p>
+        <img
+          src="images/newMulligan.png"
+          class="clickable3"
+          id="herculesmulligan"
+          onclick="herculesMulliganActions()"
+        />
+      </div>
+    </div>
+
+    <div class="characterscontainer gold" id="rightbox">
+      <div class="characters rose center-bottom topborder">
+        <p id="burrtext" class="hidename charactername">Aaron Burr</p>
+        <img
+          src="images/ArronBurr.jpg.png"
+          class="clickable3"
+          id="arronBurr"
+          onclick="arronburrActions()"
+        />
+      </div>
+
+      <div class="characters gold2 center-bottom">
+        <p id="kingtext" class="hidename charactername">King George III</p>
+        <img
+          src="images/King.jpg.png"
+          class="clickable4"
+          id="king"
+          onclick="kingActions()"
+        />
+      </div>
+      <div class="characters purple2 center-bottom">
+        <p id="lafayettetext" class="hidename charactername">La Fayette</p>
+        <img
+          src="images/lafayette.jpeg.png"
+          class="clickable3"
+          id="lafayette"
+          onclick="lafayetteActions()"
+        />
+      </div>
+    </div>
+
+    <audio src="sounds/Satisfied(1).wav" id="satisfiedSong"></audio>
+    <audio src="sounds/MyShot(1).wav" id="myshotSong"></audio>
+    <audio src="sounds/WaitforIt (1).wav" id="WaitforItSong"></audio>
+    <audio src="sounds/YoullBeBack.wav" id="YoullBeBackSong"></audio>
+    <audio src="sounds/WhatIdMiss (1).mp3" id="WhatIdMissSong"></audio>
+    <audio src="sounds/Yorktown.wav" id="YorktownSong"></audio>
+    <audio src="sounds/TakeaBreak.wav" id="TakeaBreakSong"></audio>
+    <audio src="sounds/Helpless.wav" id="HelplessSong"></audio>
+
+    <script src="script.js"></script>
+  </body>
+</html>
