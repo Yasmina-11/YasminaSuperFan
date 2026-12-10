@@ -1,4 +1,4 @@
-# YasminaSuperFan1
+# YasminaSuperFan
 
 - This is my first front end website built using **html**, **css**, and **JavaScript**
 - The goal of this project was to learn core development skills while designing and interactive user experience
